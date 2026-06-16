@@ -50,10 +50,33 @@ button:disabled {
 
 .ink-blot {
   opacity: 0;
+  animation: ink-blot-appear 8s ease-in-out 1 forwards;
 }
 
-.ink-blot-animate {
-  animation: ink-blot-appear 8s ease-in-out 1 forwards;
+.ink-blot--first {
+  left: -4px;
+  width: 34px;
+  height: 34px;
+}
+
+.ink-blot--second {
+  right: -2px;
+  width: 20px;
+  height: 20px;
+}
+
+@media (min-width: 640px) {
+  .ink-blot--first {
+    left: -18px;
+    width: 42px;
+    height: 42px;
+  }
+
+  .ink-blot--second {
+    right: -10px;
+    width: 22px;
+    height: 22px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -61,9 +84,5 @@ button:disabled {
     opacity: 0.95;
     animation: none;
     transform: rotate(var(--blot-rotate, 0deg));
-  }
-
-  .ink-blot-animate {
-    animation: none;
   }
 }

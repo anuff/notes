@@ -11,15 +11,19 @@ export function parseImageShape(value: string | null | undefined): ImageShape {
   return "square";
 }
 
+export function getCardImageSlotClasses(): string {
+  return "flex shrink-0 items-center justify-center h-44 w-40 sm:h-48 sm:w-56 md:h-56 md:w-72";
+}
+
 export function getCardImageClasses(shape: ImageShape): string {
   const base = "relative shrink-0 overflow-hidden bg-neutral-200";
   switch (shape) {
     case "rectangle":
-      return `${base} h-28 w-40 sm:h-40 sm:w-56 md:h-52 md:w-72`;
+      return `${base} h-44 w-40 sm:h-48 sm:w-56 md:h-56 md:w-72`;
     case "circle":
-      return `${base} h-28 w-28 rounded-full sm:h-40 sm:w-40 md:h-52 md:w-52`;
+      return `${base} h-44 w-44 rounded-full sm:h-48 sm:w-48 md:h-56 md:w-56`;
     default:
-      return `${base} h-28 w-28 sm:h-40 sm:w-40 md:h-52 md:w-52`;
+      return `${base} h-44 w-44 sm:h-48 sm:w-48 md:h-56 md:w-56`;
   }
 }
 

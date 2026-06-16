@@ -1,4 +1,4 @@
-﻿import Image from "next/image";
+import Image from "next/image";
 import Link from "next/link";
 
 export default function Header() {
@@ -13,7 +13,7 @@ export default function Header() {
           alt="Notes"
           width={96}
           height={32}
-          className="block h-4 w-auto mix-blend-multiply sm:h-5 md:h-6"
+          className="block h-5 w-auto mix-blend-multiply sm:h-5 md:h-6"
           priority
         />
         <Image
@@ -22,7 +22,7 @@ export default function Header() {
           width={120}
           height={32}
           aria-hidden
-          className="block h-4 w-auto translate-y-1 mix-blend-multiply sm:h-5 sm:translate-y-1.5 md:h-6 md:translate-y-2"
+          className="block h-5 w-auto translate-y-1 mix-blend-multiply sm:h-5 sm:translate-y-1.5 md:h-6 md:translate-y-2"
           priority
         />
       </Link>
@@ -32,7 +32,7 @@ export default function Header() {
         width={300}
         height={120}
         aria-hidden
-        className="h-10 w-auto shrink-0 mix-blend-multiply sm:h-14 md:h-16 lg:h-20"
+        className="h-12 w-auto shrink-0 mix-blend-multiply sm:h-14 md:h-16 lg:h-20"
       />
     </header>
   );
